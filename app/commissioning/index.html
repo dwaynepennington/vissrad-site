@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="app.css?v=3ca994f05c">
-<link rel="stylesheet" href="rail.css?v=8e74c4528c">
+<link rel="stylesheet" href="rail.css?v=6737538474">
 </head>
 <body>
 
@@ -63,6 +63,18 @@
     <a class="modrail-item" href="../analytics/index.html" title="VRBI — Analytics &amp; exports"><span class="dot"></span>VRBI</a>
     <a class="modrail-item" href="../ai/index.html" title="VRAI — Project assistant"><span class="dot"></span>VRAI</a>
   </nav>
+  <script>
+  /* This page carries its own rail (it does not load shared/shell.js): bring the active
+     module into view, fade the edge that has more modules, and let the wheel scroll the row. */
+  (function () {
+    var r = document.querySelector('.modrail'), a = r && r.querySelector('a.active'); if (!r) return;
+    var u = function () { var x = r.scrollLeft, m = r.scrollWidth - r.clientWidth; r.classList.toggle('more-l', x > 4); r.classList.toggle('more-r', m - x > 4); };
+    var show = function () { if (a && r.scrollWidth > r.clientWidth) { var right = a.offsetLeft + a.offsetWidth + 24; if (right > r.scrollLeft + r.clientWidth) r.scrollLeft = right - r.clientWidth; } u(); };
+    r.addEventListener('scroll', u, { passive: true });
+    r.addEventListener('wheel', function (e) { if (r.scrollWidth > r.clientWidth && Math.abs(e.deltaY) > Math.abs(e.deltaX)) { r.scrollLeft += e.deltaY; e.preventDefault(); } }, { passive: false });
+    addEventListener('resize', u); addEventListener('load', show); show();
+  })();
+  </script>
 
   <nav class="tabs" id="tabs"></nav>
   <main id="views"></main>
@@ -77,6 +89,6 @@
 <script src="../shared/photos.js?v=2da3d2a1e4"></script>
 <script src="pkgrules.js?v=1d8d9d1b7a"></script>
 <script src="../shared/drawrefs.js?v=7c3091a442"></script>
-<script src="app.js?v=6f46322945"></script>
+<script src="app.js?v=38d32ad2d4"></script>
 </body>
 </html>
