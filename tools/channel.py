@@ -6,8 +6,9 @@ while vissrad.com/VRSmartPlan moves on to each new release.
 A project link is a copy of a built VRSmartPlan (tools/build_vrscheduler.py --brand VRSmartPlan) in
 the site's VRSmartPlan/<name>/ folder, with:
   - its own app manifest, so installing it from the browser makes a separate app "VRSmartPlan - <Label>";
-  - window.VR_CHANNEL = {name, label, version} at the top of shared/standalone.js, which shows the
-    label and version in each tool's top bar;
+  - window.VR_CHANNEL = {name, label, version} at the top of shared/scope.js, which every page loads
+    first: the link becomes its own workspace in the browser (its data kept apart from the other
+    links'), and each tool's top bar shows the label and version;
   - optionally the Setup zip of the same version at VRSmartPlan/<name>/download/.
 The links are listed in VRSmartPlan/channels.json, which --publish-main reads so that publishing a
 new release to vissrad.com/VRSmartPlan never removes them.
@@ -65,7 +66,7 @@ def save_channels(site, data):
 
 
 def check_build(build):
-    need = ["index.html", "manifest.webmanifest", "shared/standalone.js", "team-signin.html"]
+    need = ["index.html", "manifest.webmanifest", "shared/standalone.js", "shared/scope.js", "team-signin.html"]
     miss = [n for n in need if not os.path.exists(os.path.join(build, n))]
     if miss:
         raise SystemExit(f"{build} is not a VRSmartPlan build (missing {', '.join(miss)}).")
@@ -97,8 +98,8 @@ def make_channel(site, name, label, build, version, setup):
     man["description"] = f"VRSmartPlan for {label}, version {version}."
     with open(mp, "w", encoding="utf-8") as fh:
         json.dump(man, fh, indent=2)
-    # the label and version in every tool's top bar
-    sp = os.path.join(dest, "shared", "standalone.js")
+    # its own workspace, and the label and version in every tool's top bar
+    sp = os.path.join(dest, "shared", "scope.js")
     with open(sp, encoding="utf-8") as fh:
         js = fh.read()
     stamp = json.dumps({"name": name, "label": label, "version": version}, ensure_ascii=True)
