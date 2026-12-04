@@ -1,0 +1,80 @@
+# Project links: vissrad.com/VRSmartPlan/<name>/ runs the VRSmartPlan version that
+# vissrad.com/VRSmartPlan runs on the day the link is made or updated, until it is updated again.
+# Run it from GitHub: Actions > Project link > Run workflow. No project data goes here: the site is
+# public. Team data travels through each project's SharePoint folder (Team updates).
+name: Project link
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: What to do
+        type: choice
+        options:
+          - Create, or update to the current version
+          - Remove
+        default: Create, or update to the current version
+      name:
+        description: "Link name: lower-case letters, digits and dashes. The link becomes vissrad.com/VRSmartPlan/NAME/"
+        required: true
+        type: string
+      label:
+        description: Name shown in the app's top bar and installed-app name (blank = the link name)
+        required: false
+        type: string
+      download:
+        description: Add a download page with this version's Setup zip (uses about 28 MB of the site's space)
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: project-link
+  cancel-in-progress: false
+
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Make the change
+        env:
+          ACTION: ${{ inputs.action }}
+          NAME: ${{ inputs.name }}
+          LABEL: ${{ inputs.label }}
+          DOWNLOAD: ${{ inputs.download }}
+        run: |
+          set -euo pipefail
+          NAME="$(printf '%s' "$NAME" | tr '[:upper:]' '[:lower:]' | tr ' _' '--')"
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+          if [ "$ACTION" = "Remove" ]; then
+            python3 tools/channel.py --site . --name "$NAME" --remove
+          else
+            args=(--site . --from-main --name "$NAME")
+            if [ -n "$LABEL" ]; then args+=(--label "$LABEL"); fi
+            if [ "$DOWNLOAD" = "true" ]; then args+=(--with-download); fi
+            python3 tools/channel.py "${args[@]}"
+          fi
+          echo "### Project links now" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/channel.py --site . --list | sed 's/^/    /' >> "$GITHUB_STEP_SUMMARY"
+          du -sh --exclude=.git . | awk '{print "\nSite size: " $1 " (GitHub Pages allows 1 GB)"}' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish
+        env:
+          ACTION: ${{ inputs.action }}
+        run: |
+          set -euo pipefail
+          git config user.name "VissRad project links"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A VRSmartPlan
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git commit -q -m "Project link $NAME: $ACTION"
+          git push
+          if [ "$ACTION" = "Remove" ]; then
+            echo "Removed vissrad.com/VRSmartPlan/$NAME/ (gone from the site in a few minutes)." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Live in a few minutes: https://vissrad.com/VRSmartPlan/$NAME/" >> "$GITHUB_STEP_SUMMARY"
+          fi
