@@ -1,7 +1,7 @@
 {
   "name": "VRSmartPlan",
   "short_name": "VRSmartPlan",
-  "description": "Estimating, scheduling, planning and project controls workbench from VissRad.",
+  "description": "VRSmartPlan: CPM schedule editor and Primavera P6 / Microsoft Project schedule analysis.",
   "id": "./",
   "start_url": "./index.html",
   "scope": "./",
