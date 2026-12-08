@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow">
+<script src="../shared/scope.js?v=74d9685cc1"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VREstimator — Industrial Takeoff &amp; Estimating · VRSmartPlan</title>
+<meta name="description" content="VREstimator by VRSmartPlan: on-screen drawing takeoff with assemblies, a cost breakdown structure with labor, material, equipment and subcontract, and AACE Class 1-5 EPC estimating with man-hour libraries, Bid Desk, indirects, benchmark and what-if scenarios.">
+<link rel="icon" href="assets/vissrad.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/app_icon_32.png">
+<link rel="apple-touch-icon" href="assets/app_icon_256.png">
+<meta name="theme-color" content="#0d1014">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/shell.css?v=42ab1e645b">
+<link rel="stylesheet" href="estimating.css?v=9a2b50e016">
+<link rel="stylesheet" href="vrest.css?v=32d7060a49">
+<link rel="manifest" href="../manifest.webmanifest">
+</head>
+<body>
+
+<div id="loading">
+  <img src="assets/vissrad_logo_light.png" alt="VRSmartPlan" id="load-logo">
+  <div class="t">Loading VREstimator&hellip;</div>
+</div>
+
+<div id="app" hidden>
+  <nav class="tabs" id="tabs"></nav>
+  <main id="views"></main>
+  <footer class="statusbar" id="statusbar"></footer>
+</div>
+
+<script>window.VR_STANDALONE = { title: "VREstimator", up: "../", toolBar: true, tools: [{ label: "VRScheduler", href: "../index.html", title: "VRScheduler — CPM schedule editor and P6 schedule analysis", group: "Schedule and estimate" }, { label: "VREstimator", href: "../estimator/index.html", title: "VREstimator — drawing takeoff, assemblies and EPC estimating, sent to the schedule", group: "Schedule and estimate", active: true }, { label: "VR4D", href: "../vr4d/index.html", title: "VR4D — 4D: the schedule played on the IFC model, links to activities, clash detection and BCF issues", group: "Schedule and estimate" }, { label: "VRPlanner", href: "../planner/index.html", title: "VRPlanner — capital work planning: work steps, crews, equipment, loaded into the schedule", group: "Planners" }, { label: "VRDCPlanner", href: "../dcplan/index.html", title: "VRDCPlanner — data center construction planning: power, cooling, white space and commissioning L1 to L5", group: "Planners" }, { label: "VRE&IPlanner", href: "../eiplan/index.html", title: "VRE&IPlanner — electrical and instrumentation planning: raceway, cable, terminations, testing and loop checks", group: "Planners" }, { label: "VRPowerPlanner", href: "../pwrplan/index.html", title: "VRPowerPlanner — power plant construction planning for data center campuses: engines, gas turbines, fuel cells, BESS and switchyard", group: "Planners" }, { label: "VRPowerOutage", href: "../pwrout/index.html", title: "VRPowerOutage — power plant outage planning: gas turbine inspections, engine overhauls, HRSG, transformers and return to service", group: "Planners" }, { label: "VRUpstreamPlanner", href: "../upplan/index.html", title: "VRUpstreamPlanner — upstream field development planning: well pads, hook-up, flowlines, central facility and first oil", group: "Planners" }, { label: "VRMidstreamPlanner", href: "../midplan/index.html", title: "VRMidstreamPlanner — midstream planning: pipeline spreads, HDD and bores, compressor, pump and meter stations, terminals", group: "Planners" }, { label: "VRRailHighwayPlanner", href: "../rhplan/index.html", title: "VRRailHighwayPlanner — rail and heavy highway planning: traffic phases, earthwork, paving, bridges, track, turnouts, crossings and signals", group: "Planners" }, { label: "VRTAR", href: "../tar/index.html", title: "VRTAR — turnaround estimating", group: "Turnaround and maintenance" }, { label: "VRCMMS", href: "../cmms/index.html", title: "VRCMMS — maintenance management: assets, work orders, preventive maintenance and backlog", group: "Turnaround and maintenance" }, { label: "VRPCS", href: "../controls/index.html", title: "VRPCS — project controls system and cost tracking: budget, earned and actual hours, SPI and CPI, progress from P6 / MS Project updates, completions and punch", group: "Project controls" }, { label: "VRRisk", href: "../risk/index.html", title: "VRRisk — risk register: 5x5 matrix tied to WBS cost and P6 activities", group: "Project controls" }], file: true, schedule: "../index.html#editor", controls: "../controls/index.html#/schedule", vr4d: "../vr4d/index.html#model", brand: "VRSmartPlan" };</script>
+<script src="../shared/license.js?v=f071b3125a"></script>
+<script src="shared/lib.js?v=f413ec2305"></script>
+<script src="shared/shell.js?v=4af9fea4d6"></script>
+<script src="shared/standalone.js?v=900c95d501"></script>
+<script src="shared/drawrefs.js?v=0cbffba8d0"></script>
+<script src="shared/sheetio.js?v=df79533fad"></script>
+<script src="pdftakeoff.js?v=d45933baed"></script>
+<script src="board.js?v=25be2e40f6"></script>
+<script src="cbs.js?v=60697e17fb"></script>
+<script src="crews.js?v=b275e5aec8"></script>
+<script src="dxf.js?v=78abce899d"></script>
+<script src="samples/cad/cad-demo.js?v=91957c31f0"></script>
+<script src="cadtakeoff.js?v=a9d6f36ffc"></script>
+<script src="ifccore.js?v=5d8809e025"></script>
+<script src="vendor/vrtar-writers.js?v=bef65b6e64"></script>
+<script src="schedule.js?v=9ebc20c4aa"></script>
+<script src="xio.js?v=9e2cae9051"></script>
+<script src="data.js?v=62cd8d0e0d"></script>
+<script src="app.js?v=f1f9270516"></script>
+<script src="../shared/demo.js?v=31534fc285"></script>
+</body>
+</html>
