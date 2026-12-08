@@ -1,0 +1,11 @@
+{
+  "channels": {
+    "demo1": {
+      "hidden": true,
+      "label": "Demo",
+      "updated": "2026-12-08",
+      "version": "2026.12.08-910e522-demo"
+    }
+  },
+  "note": "Project links (tools/channel.py). Each is a folder here; --publish-main keeps them."
+}

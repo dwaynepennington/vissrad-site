@@ -80,7 +80,25 @@ def sha256(path):
     return h.hexdigest()
 
 
-def make_channel(site, name, label, build, version, setup):
+def noindex(dest):
+    """Keep a link's pages out of search engines (a demo build, or --noindex)."""
+    tag = '<meta name="robots" content="noindex, nofollow">'
+    for root, _, files in os.walk(dest):
+        for n in files:
+            if not n.endswith(".html"):
+                continue
+            p = os.path.join(root, n)
+            with open(p, encoding="utf-8") as fh:
+                h = fh.read()
+            if 'name="robots"' in h:
+                continue
+            m = re.search(r"<head[^>]*>", h, re.I)
+            if m:
+                with open(p, "w", encoding="utf-8") as fh:
+                    fh.write(h[:m.end()] + tag + h[m.end():])
+
+
+def make_channel(site, name, label, build, version, setup, hide=False):
     check_build(build)
     top = set(os.listdir(build))
     if name in RESERVED or name in top:
@@ -105,7 +123,12 @@ def make_channel(site, name, label, build, version, setup):
     stamp = json.dumps({"name": name, "label": label, "version": version}, ensure_ascii=True)
     with open(sp, "w", encoding="utf-8") as fh:
         fh.write(f"window.VR_CHANNEL={stamp};\n" + js)
+    demo = os.path.exists(os.path.join(dest, "shared", "demo.js"))   # a --demo-client build
+    if hide or demo:
+        noindex(dest)
     entry = {"label": label, "version": version, "updated": datetime.date.today().isoformat()}
+    if hide or demo:
+        entry["hidden"] = True
     if setup:
         dl = os.path.join(dest, "download")
         os.makedirs(dl, exist_ok=True)
@@ -199,6 +222,7 @@ def main(argv=None):
     ap.add_argument("--setup", help="the Setup zip of the same version (optional)")
     ap.add_argument("--from-main", action="store_true", help="pin to the version vissrad.com/VRSmartPlan runs now")
     ap.add_argument("--with-download", action="store_true", help="with --from-main: add a download page with its Setup zip")
+    ap.add_argument("--noindex", action="store_true", help="keep the link's pages out of search engines (always for a demo build)")
     ap.add_argument("--remove", action="store_true")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--publish-main", metavar="BUILD")
@@ -227,7 +251,7 @@ def main(argv=None):
         raise SystemExit("--build and --version are needed to create or move a project link.")
     if a.setup and not os.path.isfile(a.setup):
         raise SystemExit(f"{a.setup} not found.")
-    make_channel(a.site, a.name, (a.label or a.name).strip(), a.build, a.version.strip(), a.setup)
+    make_channel(a.site, a.name, (a.label or a.name).strip(), a.build, a.version.strip(), a.setup, a.noindex)
 
 
 if __name__ == "__main__":
