@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Controls Dashboard and Earned Value Reporting | VRSmartPlan</title>
+<meta name="description" content="A one-page project controls board for the weekly meeting: S-curve, manpower, float and work accomplished, built from the P6 update and contractors' weekly reports, with earned value from VRPCS. Out to Excel, PDF, PowerPoint, Power BI or SharePoint.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VissRad">
+<meta property="og:title" content="Project Controls Dashboard and Earned Value Reporting | VRSmartPlan">
+<meta property="og:description" content="A one-page project controls board for the weekly meeting: S-curve, manpower, float and work accomplished, built from the P6 update and contractors' weekly reports, with earned value from VRPCS. Out to Excel, PDF, PowerPoint, Power BI or SharePoint.">
+<meta property="og:url" content="https://vissrad.com/project-controls-dashboard.html">
+<meta property="og:image" content="https://vissrad.com/assets/img/control-room.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Project Controls Dashboard and Earned Value Reporting | VRSmartPlan">
+<meta name="twitter:description" content="A one-page project controls board for the weekly meeting: S-curve, manpower, float and work accomplished, built from the P6 update and contractors' weekly reports, with earned value from VRPCS. Out to Excel, PDF, PowerPoint, Power BI or SharePoint.">
+<meta name="twitter:image" content="https://vissrad.com/assets/img/control-room.webp">
+<link rel="canonical" href="https://vissrad.com/project-controls-dashboard.html">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('vissrad-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<style>
+.vrp-chapters{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--space-2) var(--space-6);margin-top:var(--space-4);padding:0;list-style:none}
+.vrp-ch{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;padding:var(--space-2) var(--space-3);border-radius:var(--radius-sm,6px);color:var(--color-text-muted,inherit);font-size:0.95rem}
+.vrp-ch:hover,.vrp-ch:focus-visible{background:var(--color-surface-2,rgba(255,255,255,.06));color:var(--color-text,inherit)}
+.vrp-ch:focus-visible{outline:2px solid var(--color-primary,#e23a34);outline-offset:1px}
+.vrp-ch .mono{display:inline-block;min-width:3.2em;color:var(--color-primary,#e23a34)}
+</style>
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('vissrad-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://vissrad.com/#org","name":"VissRad","legalName":"Pennington Group LLC","url":"https://vissrad.com/","logo":"https://vissrad.com/assets/img/og-card.png","slogan":"Wisdom in decision making","address":{"@type":"PostalAddress","addressLocality":"Houston","addressRegion":"TX","addressCountry":"US"},"parentOrganization":{"@type":"Organization","name":"Pennington Group Associates","url":"https://penningtongrp.com/"},"sameAs":["https://penningtongrp.com/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vissrad.com/"}, {"@type": "ListItem", "position": 2, "name": "Solutions", "item": "https://vissrad.com/solutions.html"}, {"@type": "ListItem", "position": 3, "name": "Project controls dashboard", "item": "https://vissrad.com/project-controls-dashboard.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need Power BI?", "acceptedAnswer": {"@type": "Answer", "text": "No. The board, Excel workbook, PowerPoint and PDF work on their own. The Power BI project is there if your organization reports in Power BI."}}, {"@type": "Question", "name": "Can it read any contractor\u2019s report?", "acceptedAnswer": {"@type": "Answer", "text": "It reads the layouts it has seen exactly and matches other layouts by their labels, showing you every value it found and every check that failed so you confirm before anything is saved."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "operatingSystem": "Windows, macOS, Web browser", "applicationCategory": "BusinessApplication", "url": "https://vissrad.com/project-controls-dashboard.html", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "14-day free trial"}, "publisher": {"@id": "https://vissrad.com/#org"}, "name": "VRSmartPlan Project Dashboard", "applicationSubCategory": "Project controls reporting software", "featureList": ["One-page project board", "Contractor weekly report reader", "Earned value from rules of credit", "Excel, PDF, PowerPoint, Power BI and SharePoint output"]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="header__inner">
+    <a class="logo" href="index.html" aria-label="VissRad home">
+      <img class="logo__mark" src="assets/brand/mark-red.svg" alt="" width="54" height="17">
+      <span class="logo__type">VissRad</span>
+    </a>
+      <p class="header__tag">&ldquo;Wisdom In Decision Making&rdquo;</p>
+    <nav class="nav" aria-label="Main">
+      <a href="vrsmartplan.html">VRSmartPlan</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="platform.html">Platform</a>
+      <a href="modules.html">Modules</a>
+      <a href="demo.html">Demo</a>
+      <a href="company.html">Company</a>
+    </nav>
+    <div class="header__actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch color theme"></button>
+      <a class="btn btn--primary btn--sm" href="contact.html">Request a demo</a>
+      <button class="icon-btn burger" type="button" data-burger aria-expanded="false" aria-label="Open menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="drawer" data-drawer data-open="false">
+  <a href="vrsmartplan.html">VRSmartPlan</a>
+  <a href="solutions.html">Solutions</a>
+  <a href="platform.html">Platform</a>
+  <a href="modules.html">Modules</a>
+  <a href="demo.html">Demo</a>
+  <a href="company.html">Company</a>
+  <a class="btn btn--primary" href="contact.html">Request a demo</a>
+</div>
+
+
+<main id="main">
+  <section class="pagehead gridbg">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Home</a> / <a href="solutions.html">Solutions</a> / Project controls dashboard</p>
+      <p class="eyebrow">Project controls dashboard</p>
+      <h1 class="h-1">The weekly meeting, on one page, from the data you already have.</h1>
+      <p class="lede" style="margin-top:var(--space-6);max-width:68ch">The Project Dashboard turns the P6 update and the contractors&rsquo; weekly reports into one 16:9 board named after the project. VRPCS adds earned value and cost by cost code from rules of credit, so SPI and CPI rest on measured progress rather than a typed percentage.</p>
+      <div class="btn-row" style="margin-top:var(--space-8)"><a class="btn btn--primary" href="/VRSmartPlan/" target="_blank" rel="noopener">Open VRSmartPlan</a><a class="btn btn--ghost" href="contact.html">Book a walkthrough</a><a class="btn btn--ghost" href="vrsmartplan.html#download">Download for Windows and Mac</a></div>
+    </div>
+  </section>
+  <section class="section section--rule">
+    <div class="wrap">
+      <div class="toolgrid">
+        <div class="tool reveal"><h3>One board</h3><p>S-curve, peak manpower planned and actual, float, look-ahead and work accomplished, with the figures behind every visual on hover.</p></div>
+        <div class="tool reveal"><h3>Contractor weekly reports</h3><p>Drop the contractor&rsquo;s weekly PDF. It is read even when contractors use different layouts, every value found is shown with its page, and the figures are checked against each other and last week before they reach the board.</p></div>
+        <div class="tool reveal"><h3>Earned value from VRPCS</h3><p>Earned, actual and budget hours, SPI and CPI, and cost by cost code for every cost type, from rules of credit and hours times rate.</p></div>
+        <div class="tool reveal"><h3>Excel</h3><p>A report workbook with the board rebuilt in Excel and working filter dropdowns, the charts as sheets, and tables ready for Power BI.</p></div>
+        <div class="tool reveal"><h3>PowerPoint and PDF</h3><p>An editable PowerPoint with native text, shapes and charts, and a PDF report for the record.</p></div>
+        <div class="tool reveal"><h3>Power BI</h3><p>A Power BI project with this project&rsquo;s data in one download: overview, Gantt, look-ahead and procurement pages in light and dark mode.</p></div>
+        <div class="tool reveal"><h3>SharePoint and Teams</h3><p>A self-contained read-only page to publish to the team site, so the team sees this week&rsquo;s board without installing anything.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section section--panel">
+    <div class="wrap">
+      <div class="split split--top">
+        <div class="reveal">
+          <h2 class="h-2">What the metrics rest on</h2>
+          <p class="body-muted" style="margin-top:var(--space-5)">Planned value is calculated on working calendars and BEI follows DCMA. Each KPI shows how it was checked against its inputs, so the number holds up when someone asks where it came from.</p>
+          <ul class="feat" style="margin-top:var(--space-6)">
+            <li><strong>Trend per contractor</strong>, each report keeping its own line</li>
+            <li><strong>Duplicate-week detection</strong> when a report is dropped twice</li>
+            <li><strong>No branding</strong> on report documents unless you want it</li>
+          </ul>
+        </div>
+        <figure class="reveal"><img src="assets/img/control-room.webp" alt="Project controls team reviewing performance on screens" loading="lazy" style="width:100%;height:auto;border:1px solid var(--color-border);border-radius:var(--radius-md)"></figure>
+      </div>
+    </div>
+  </section>
+  <section class="section section--rule">
+    <div class="wrap wrap--default">
+      <h2 class="h-2 reveal">Questions</h2>
+      <div class="faq" style="margin-top:var(--space-6)">
+        <details><summary>Do I need Power BI?</summary><p>No. The board, Excel workbook, PowerPoint and PDF work on their own. The Power BI project is there if your organization reports in Power BI.</p></details>
+        <details><summary>Can it read any contractor&rsquo;s report?</summary><p>It reads the layouts it has seen exactly and matches other layouts by their labels, showing you every value it found and every check that failed so you confirm before anything is saved.</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="section section--tight">
+    <div class="wrap">
+      <p class="eyebrow">Related</p>
+      <div class="btn-row" style="margin-top:var(--space-4)"><a class="arrow-link" href="procurement-delivery-tracker.html" style="margin-right:var(--space-6)">Procurement delivery tracker <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a><a class="arrow-link" href="p6-schedule-editor.html" style="margin-right:var(--space-6)">P6 schedule editor <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a><a class="arrow-link" href="platform.html" style="margin-right:var(--space-6)">VissRad platform <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+  <section class="section section--panel">
+    <div class="wrap" style="text-align:center">
+      <h2 class="h-2 reveal">See it on your own schedule.</h2>
+      <p class="lede reveal" style="margin:var(--space-5) auto 0;max-width:56ch">Open VRSmartPlan in the browser with a 14-day trial, or send us a P6 file and we will walk you through it on your own project.</p>
+      <div class="btn-row reveal" style="justify-content:center;margin-top:var(--space-8)"><a class="btn btn--primary" href="/VRSmartPlan/" target="_blank" rel="noopener">Open VRSmartPlan</a><a class="btn btn--ghost" href="contact.html">Request a demo</a></div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="VissRad home">
+          <img class="logo__mark" src="assets/brand/mark-red.svg" alt="" width="54" height="17">
+          <span class="logo__type">VissRad</span>
+        </a>
+        <p class="footer__tag">Wisdom in decision making</p>
+        <p class="small" style="margin-top:var(--space-5);max-width:34ch">Integrated project controls, completions and finance applications for industrial capital projects.</p>
+        <p class="small" style="margin-top:var(--space-5);max-width:34ch">Built by <a class="link" href="https://penningtongrp.com" rel="noopener">Pennington Group Associates</a> &mdash; data driven project management &amp; controls.</p>
+      </div>
+      <div>
+        <h3>Product</h3>
+        <ul role="list">
+          <li><a href="vrsmartplan.html">VRSmartPlan</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
+          <li><a href="platform.html">Platform</a></li>
+          <li><a href="modules.html">All modules</a></li>
+          <li><a href="platform.html#link">Link exchange</a></li>
+          <li><a href="platform.html#deployment">Deployment</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Evaluate</h3>
+        <ul role="list">
+          <li><a href="/app/" target="_blank" rel="noopener">Live demo</a></li>
+          <li><a href="contact.html">Request a demo</a></li>
+          <li><a href="modules.html#vissradai">VRAI</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul role="list">
+          <li><a href="company.html">About</a></li>
+          <li><a href="company.html#services">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://penningtongrp.com" rel="noopener">Pennington Group</a></li>
+          <li><a href="legal.html">Terms &amp; legal</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__base">
+      <p>&copy; 2026 Pennington Group LLC. All rights reserved. VissRad&trade; and the VissRad application names are trademarks of Pennington Group LLC. <a href="legal.html">Terms &amp; legal</a></p>
+      <p class="mono">Houston, Texas &middot; vissrad.com</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+<script>
+document.querySelectorAll('.vrp-ch').forEach(function(b){b.addEventListener('click',function(){var v=document.getElementById('vrp-video');v.currentTime=+b.dataset.t;v.play();v.scrollIntoView({behavior:'smooth',block:'center'});});});
+</script>
+</body>
+</html>

@@ -27,7 +27,8 @@
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/style.css">
-<script>try{var t=localStorage.getItem('vissrad-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('vissrad-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://vissrad.com/#org","name":"VissRad","legalName":"Pennington Group LLC","url":"https://vissrad.com/","logo":"https://vissrad.com/assets/img/og-card.png","slogan":"Wisdom in decision making","address":{"@type":"PostalAddress","addressLocality":"Houston","addressRegion":"TX","addressCountry":"US"},"parentOrganization":{"@type":"Organization","name":"Pennington Group Associates","url":"https://penningtongrp.com/"},"sameAs":["https://penningtongrp.com/"]}</script>
 </head>
 <body>
 
@@ -41,6 +42,8 @@
     </a>
       <p class="header__tag">&ldquo;Wisdom In Decision Making&rdquo;</p>
     <nav class="nav" aria-label="Main">
+      <a href="vrsmartplan.html">VRSmartPlan</a>
+      <a href="solutions.html">Solutions</a>
       <a href="platform.html" aria-current="page">Platform</a>
       <a href="modules.html">Modules</a>
       <a href="demo.html">Demo</a>
@@ -56,6 +59,8 @@
   </div>
 </header>
 <div class="drawer" data-drawer data-open="false">
+  <a href="vrsmartplan.html">VRSmartPlan</a>
+  <a href="solutions.html">Solutions</a>
   <a href="platform.html" aria-current="page">Platform</a>
   <a href="modules.html">Modules</a>
   <a href="demo.html">Demo</a>
@@ -199,7 +204,7 @@
       </div>
       <div class="callout callout--neutral reveal" style="margin-top:var(--space-10)">
         <h3 class="h-4">What VissRad does not claim</h3>
-        <p class="small" style="margin-top:var(--space-3)">There is no single shared database behind the suite &mdash; integration is document exchange, and that is a deliberate choice. Primavera P6 is a file import, not a live two-way link. Payment files follow NACHA and ISO 20022 layouts but are not bank-certified for transmission, and the demo build stamps them accordingly. Bulk invoice import from CSV and PDF is a stub, not a shipping feature. Live 3D model translation depends on your own Autodesk platform entitlements. We would rather you read that here than discover it in month three.</p>
+        <p class="small" style="margin-top:var(--space-3)">There is no single shared database behind the suite &mdash; integration is document exchange, and that is a deliberate choice. Primavera P6 exchange is by file (XER and XML in, P6-ready XER out), not a live API connection. Payment files follow NACHA and ISO 20022 layouts but are not bank-certified for transmission, and the demo build stamps them accordingly. Bulk invoice import from CSV and PDF is a stub, not a shipping feature. Live 3D model translation depends on your own Autodesk platform entitlements. We would rather you read that here than discover it in month three.</p>
       </div>
     </div>
   </section>
@@ -243,6 +248,8 @@
       <div>
         <h3>Product</h3>
         <ul role="list">
+          <li><a href="vrsmartplan.html">VRSmartPlan</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
           <li><a href="platform.html">Platform</a></li>
           <li><a href="modules.html">All modules</a></li>
           <li><a href="platform.html#link">Link exchange</a></li>

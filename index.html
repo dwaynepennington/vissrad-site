@@ -27,10 +27,15 @@
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/style.css">
-<script>try{var t=localStorage.getItem('vissrad-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('vissrad-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VissRad Suite","applicationCategory":"BusinessApplication","operatingSystem":"Windows, Web","url":"https://vissrad.com/","description":"Integrated project controls, completions, work packaging and finance applications for industrial capital projects.","publisher":{"@type":"Organization","name":"VissRad","slogan":"Wisdom in decision making","url":"https://vissrad.com/"}}
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://vissrad.com/#site","url":"https://vissrad.com/","name":"VissRad","publisher":{"@id":"https://vissrad.com/#org"}},
+{"@type":"SoftwareApplication","name":"VissRad Suite","applicationCategory":"BusinessApplication","applicationSubCategory":"Project controls software","operatingSystem":"Windows, macOS, Web browser","url":"https://vissrad.com/","description":"Project controls, commissioning, work packaging, cost, scheduling and finance applications for industrial capital projects, linked so that progress, cost, certification and payment agree.","publisher":{"@id":"https://vissrad.com/#org"}},
+{"@type":"SoftwareApplication","name":"VRSmartPlan","applicationCategory":"BusinessApplication","applicationSubCategory":"Construction estimating and scheduling software","operatingSystem":"Windows, macOS, Web browser","url":"https://vissrad.com/vrsmartplan.html","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"14-day free trial"},"publisher":{"@id":"https://vissrad.com/#org"}}
+]}
 </script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://vissrad.com/#org","name":"VissRad","legalName":"Pennington Group LLC","url":"https://vissrad.com/","logo":"https://vissrad.com/assets/img/og-card.png","slogan":"Wisdom in decision making","address":{"@type":"PostalAddress","addressLocality":"Houston","addressRegion":"TX","addressCountry":"US"},"parentOrganization":{"@type":"Organization","name":"Pennington Group Associates","url":"https://penningtongrp.com/"},"sameAs":["https://penningtongrp.com/"]}</script>
 </head>
 <body>
 
@@ -44,6 +49,8 @@
     </a>
       <p class="header__tag">&ldquo;Wisdom In Decision Making&rdquo;</p>
     <nav class="nav" aria-label="Main">
+      <a href="vrsmartplan.html">VRSmartPlan</a>
+      <a href="solutions.html">Solutions</a>
       <a href="platform.html">Platform</a>
       <a href="modules.html">Modules</a>
       <a href="demo.html">Demo</a>
@@ -59,6 +66,8 @@
   </div>
 </header>
 <div class="drawer" data-drawer data-open="false">
+  <a href="vrsmartplan.html">VRSmartPlan</a>
+  <a href="solutions.html">Solutions</a>
   <a href="platform.html">Platform</a>
   <a href="modules.html">Modules</a>
   <a href="demo.html">Demo</a>
@@ -79,7 +88,7 @@
       <p class="lede hero__lede">VissRad is a Suite of Interactive Smart Tools for Project Delivery — project controls, commissioning, work packaging and finance for industrial capital projects — where progress, cost, certification and payment stay tied to one another instead of drifting apart in eleven spreadsheets.</p>
       <div class="btn-row hero__cta">
         <a class="btn btn--primary" href="platform.html">How the platform works</a>
-        <a class="btn btn--ghost" href="#overview">Watch the 15-minute overview</a>
+        <a class="btn btn--ghost" href="#overview">Watch the 8-minute overview</a>
         <a class="btn btn--ghost" href="/app/" target="_blank" rel="noopener">See the working demo</a>
       </div>
     </div>
@@ -88,13 +97,47 @@
   <div class="specstrip">
     <div class="specstrip__inner">
       <span>25 modules in 5 packs</span>
-      <span>Primavera P6 import</span>
+      <span>VRSmartPlan: 15 tools in one browser tab</span>
+      <span>Primavera P6 import and export</span>
       <span>Earned value &amp; EAC forecasting</span>
       <span>Power BI star-schema exports</span>
       <span>SQLite or PostgreSQL</span>
       <span>Desktop, on-prem or cloud</span>
     </div>
   </div>
+
+
+  <!-- ================= VRSMARTPLAN SHOWCASE ================= -->
+  <section class="section" id="vrsmartplan">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <p class="eyebrow">VRSmartPlan</p>
+          <h2 class="h-1">From the estimate to a P6-ready schedule and its controls, in one browser tab.</h2>
+          <p class="lede" style="margin-top:var(--space-6)">Fifteen tools on one tool bar: estimating with automated takeoff, a CPM schedule editor, eight planners, turnarounds, maintenance, 4D on the model, project controls, risk and a weekly Project Dashboard. Planners with little or no P6 experience build a schedule the master scheduler can load straight into Primavera P6.</p>
+          <ul class="feat" style="margin-top:var(--space-6)">
+            <li><strong>Runs where IT allows nothing.</strong> Open it in the browser, or install it on Windows or Mac with no administrator rights and no server.</li>
+            <li><strong>Priced from public data.</strong> A Cost Book of 134,594 rates in 55 data sets: Davis-Bacon wages, USACE equipment rates, DOT bid prices, NETL process equipment and more.</li>
+            <li><strong>Reports the meeting actually uses.</strong> One board out to Excel, PDF, PowerPoint, Power BI or a SharePoint page for the team.</li>
+          </ul>
+          <div class="btn-row" style="margin-top:var(--space-8)">
+            <a class="btn btn--primary" href="vrsmartplan.html">Explore VRSmartPlan</a>
+            <a class="btn btn--ghost" href="/VRSmartPlan/" target="_blank" rel="noopener">Open it now, free trial</a>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="sc" data-showcase role="img" aria-label="Animated VRSmartPlan screen: a Gantt chart with critical activities in red, a data date line, an S-curve and SPI, CPI and earned progress figures. Synthetic data."></div>
+          <p class="tiny" style="margin-top:var(--space-3);color:var(--color-text-faint)">Illustration with synthetic data. Click a tab to pause.</p>
+        </div>
+      </div>
+      <div class="counters" style="margin-top:var(--space-16)">
+        <div class="stat reveal"><p class="stat__num" data-count="15">15</p><p class="stat__label">tools on one tool bar</p></div>
+        <div class="stat reveal"><p class="stat__num" data-count="134594">134,594</p><p class="stat__label">public cost rates in the Cost Book</p></div>
+        <div class="stat reveal"><p class="stat__num" data-count="330">330</p><p class="stat__label">turnaround estimating modules</p></div>
+        <div class="stat reveal"><p class="stat__num" data-count="25">25</p><p class="stat__label">suite modules in five packs</p></div>
+      </div>
+    </div>
+  </section>
 
   <!-- ================= OVERVIEW VIDEO ================= -->
   <section class="section section--rule" id="overview">
@@ -527,7 +570,7 @@
             </div>
             <svg class="mod__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3 4 7v10l8 4 8-4V7l-8-4z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg>
           </div>
-          <p class="mod__desc">Pairs one P6, CSV or XLSX schedule with one elevation drawing and paints construction status over time. Planned sequence, progress versus plan and forecast views with SPI, finish variance and an S-curve. No 3D model required; when there is one, VR4D opens federated IFC models with clash detection and BCF issues.</p>
+          <p class="mod__desc">Plays a P6, CSV or XLSX schedule on an elevation drawing or on the IFC model, and paints construction status over time. Planned sequence, progress versus plan and forecast views with SPI, finish variance and an S-curve. No 3D model required; when there is one, VR4D opens federated IFC models with clash detection and BCF issues.</p>
           <div class="mod__tags">
             <span class="chip">No model needed</span><span class="chip">SPI</span><span class="chip">S-curve</span>
           </div>
@@ -682,12 +725,12 @@
           <p class="eyebrow">VR4D</p>
           <h2 class="h-1">Schedule time, painted onto a picture of the job.</h2>
           <div class="stack" style="margin-top:var(--space-6)">
-            <p class="body-muted">Most 4D tools demand a federated model, a modeling team and a license stack before anyone can see the sequence. VR4D asks for one schedule and one elevation drawing.</p>
+            <p class="body-muted">Most 4D tools demand a federated model, a modeling team and a license stack before anyone can see the sequence. VR4D starts from one schedule and one elevation drawing, and steps up to the IFC model when you have one.</p>
             <p class="body-muted">Draw the regions once, map them to activities, and the drawing colors itself by status over time — planned sequence, progress versus plan, and forecast, with SPI, finish variance, an S-curve and an activity register alongside.</p>
           </div>
           <ul class="feat" style="margin-top:var(--space-6)">
             <li><strong>Takes</strong> P6 XER or XML, CSV or XLSX</li>
-            <li><strong>Backdrop</strong> elevation drawing, Navisworks viewpoint, or optional live 3D</li>
+            <li><strong>Backdrop</strong> elevation drawing, Navisworks viewpoint, or the IFC model with rule-based links to activities</li>
             <li><strong>Standalone</strong> by design — its own database, no suite install required</li>
           </ul>
           <div class="btn-row" style="margin-top:var(--space-8)">
@@ -757,7 +800,7 @@
 
       <div class="callout callout--neutral reveal" style="margin-top:var(--space-10)">
         <h3 class="h-4">What VissRad does not claim</h3>
-        <p class="small" style="margin-top:var(--space-3)">Primavera P6 is a file-based import, not a live two-way integration. Payment files are generated in NACHA and ISO 20022 formats but are not bank-certified for transmission. Live 3D model translation depends on your own Autodesk platform entitlements. Clash detection works on the IFC geometry VR4D draws in the browser; it does not align models or apply rules beyond clearance. We would rather tell you this on the website than in month three.</p>
+        <p class="small" style="margin-top:var(--space-3)">Primavera P6 exchange is by file (XER and XML in, P6-ready XER out), not a live API connection. Payment files are generated in NACHA and ISO 20022 formats but are not bank-certified for transmission. Live 3D model translation depends on your own Autodesk platform entitlements. Clash detection works on the IFC geometry VR4D draws in the browser; it does not align models or apply rules beyond clearance. We would rather tell you this on the website than in month three.</p>
       </div>
     </div>
   </section>
@@ -806,6 +849,8 @@
       <div>
         <h3>Product</h3>
         <ul role="list">
+          <li><a href="vrsmartplan.html">VRSmartPlan</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
           <li><a href="platform.html">Platform</a></li>
           <li><a href="modules.html">All modules</a></li>
           <li><a href="platform.html#link">Link exchange</a></li>
@@ -838,6 +883,7 @@
   </div>
 </footer>
 
+<script src="assets/js/showcase.js" defer></script>
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>
