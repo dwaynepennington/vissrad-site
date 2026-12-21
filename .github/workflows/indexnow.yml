@@ -1,0 +1,40 @@
+# Tell Bing, Yandex, Seznam, Naver and other IndexNow search engines about changed pages
+# as soon as a push to the default branch publishes them, instead of waiting to be recrawled.
+# Google does not use IndexNow: it reads the sitemap (submit it once in Google Search Console).
+# The key file KEY.txt at the site root proves the site owns the key; the key itself is not secret.
+name: IndexNow
+
+on:
+  push:
+    branches: [master, main]
+    paths: ['**.html', 'sitemap.xml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+      - name: Submit changed pages
+        env:
+          HOST: vissrad.com
+          KEY: 9b562357303d440e99fcdfd645d5fa8d
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || ! git rev-parse HEAD~1 >/dev/null 2>&1; then
+            urls=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g')
+          else
+            urls=$(git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v -E '^(VRSmartPlan|app|downloads|tools)/|^404\.html$|^thanks\.html$' \
+                   | sed "s#^index\.html\$##; s#^#https://$HOST/#")
+            urls="$urls"$'\n'"https://$HOST/sitemap.xml"
+          fi
+          json=$(printf '%s\n' $urls | sort -u | python3 -c "import sys,json;u=[l.strip() for l in sys.stdin if l.strip()];print(json.dumps({'host':'$HOST','key':'$KEY','keyLocation':'https://$HOST/$KEY.txt','urlList':u}))")
+          echo "$json"
+          code=$(curl -s -o /dev/stderr -w '%{http_code}' -H 'Content-Type: application/json; charset=utf-8' -d "$json" https://api.indexnow.org/indexnow)
+          echo "IndexNow answered HTTP $code (200 or 202 means accepted)"

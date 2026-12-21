@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P6 Schedule Editor for Planners Without P6 Skills | VRSmartPlan</title>
+<meta name="description" content="Build a CPM schedule in the browser and hand the master scheduler a P6-ready XER: critical path and float as P6 calculates them, a readiness review before export, look-aheads, Gantt charts and Monte Carlo risk.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VissRad">
+<meta property="og:title" content="P6 Schedule Editor for Planners Without P6 Skills | VRSmartPlan">
+<meta property="og:description" content="Build a CPM schedule in the browser and hand the master scheduler a P6-ready XER: critical path and float as P6 calculates them, a readiness review before export, look-aheads, Gantt charts and Monte Carlo risk.">
+<meta property="og:url" content="https://vissrad.com/p6-schedule-editor.html">
+<meta property="og:image" content="https://vissrad.com/assets/img/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="P6 Schedule Editor for Planners Without P6 Skills | VRSmartPlan">
+<meta name="twitter:description" content="Build a CPM schedule in the browser and hand the master scheduler a P6-ready XER: critical path and float as P6 calculates them, a readiness review before export, look-aheads, Gantt charts and Monte Carlo risk.">
+<meta name="twitter:image" content="https://vissrad.com/assets/img/og-card.png">
+<link rel="canonical" href="https://vissrad.com/p6-schedule-editor.html">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('vissrad-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<style>
+.vrp-chapters{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--space-2) var(--space-6);margin-top:var(--space-4);padding:0;list-style:none}
+.vrp-ch{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;padding:var(--space-2) var(--space-3);border-radius:var(--radius-sm,6px);color:var(--color-text-muted,inherit);font-size:0.95rem}
+.vrp-ch:hover,.vrp-ch:focus-visible{background:var(--color-surface-2,rgba(255,255,255,.06));color:var(--color-text,inherit)}
+.vrp-ch:focus-visible{outline:2px solid var(--color-primary,#e23a34);outline-offset:1px}
+.vrp-ch .mono{display:inline-block;min-width:3.2em;color:var(--color-primary,#e23a34)}
+</style>
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('vissrad-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://vissrad.com/#org","name":"VissRad","legalName":"Pennington Group LLC","url":"https://vissrad.com/","logo":"https://vissrad.com/assets/img/og-card.png","slogan":"Wisdom in decision making","address":{"@type":"PostalAddress","addressLocality":"Houston","addressRegion":"TX","addressCountry":"US"},"parentOrganization":{"@type":"Organization","name":"Pennington Group Associates","url":"https://penningtongrp.com/"},"sameAs":["https://penningtongrp.com/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vissrad.com/"}, {"@type": "ListItem", "position": 2, "name": "Solutions", "item": "https://vissrad.com/solutions.html"}, {"@type": "ListItem", "position": 3, "name": "P6 schedule editor", "item": "https://vissrad.com/p6-schedule-editor.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which P6 versions does the XER export work with?", "acceptedAnswer": {"@type": "Answer", "text": "The export copies the tables and columns P6 itself writes, taken from a real P6 export. The planner picks a resource for hours and cost, and calendars go out as project calendars, which is what a master scheduler expects on import."}}, {"@type": "Question", "name": "Does the readiness review stop me exporting?", "acceptedAnswer": {"@type": "Answer", "text": "No. It reports what needs attention and why, with each affected activity one click away, and then lets you export."}}, {"@type": "Question", "name": "Can I use it without ever touching P6?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The editor schedules, statuses, levels and reports on its own. P6 is optional."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "operatingSystem": "Windows, macOS, Web browser", "applicationCategory": "BusinessApplication", "url": "https://vissrad.com/p6-schedule-editor.html", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "14-day free trial"}, "publisher": {"@id": "https://vissrad.com/#org"}, "name": "VRScheduler Schedule Editor", "applicationSubCategory": "CPM scheduling software", "featureList": ["P6 XER and XML import", "P6-ready XER export", "Critical path and total float as P6 calculates them", "Readiness review before export", "Look-ahead plans", "Monte Carlo schedule risk", "Schedule acceleration"]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="header__inner">
+    <a class="logo" href="index.html" aria-label="VissRad home">
+      <img class="logo__mark" src="assets/brand/mark-red.svg" alt="" width="54" height="17">
+      <span class="logo__type">VissRad</span>
+    </a>
+      <p class="header__tag">&ldquo;Wisdom In Decision Making&rdquo;</p>
+    <nav class="nav" aria-label="Main">
+      <a href="vrsmartplan.html">VRSmartPlan</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="platform.html">Platform</a>
+      <a href="modules.html">Modules</a>
+      <a href="demo.html">Demo</a>
+      <a href="company.html">Company</a>
+    </nav>
+    <div class="header__actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch color theme"></button>
+      <a class="btn btn--primary btn--sm" href="contact.html">Request a demo</a>
+      <button class="icon-btn burger" type="button" data-burger aria-expanded="false" aria-label="Open menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="drawer" data-drawer data-open="false">
+  <a href="vrsmartplan.html">VRSmartPlan</a>
+  <a href="solutions.html">Solutions</a>
+  <a href="platform.html">Platform</a>
+  <a href="modules.html">Modules</a>
+  <a href="demo.html">Demo</a>
+  <a href="company.html">Company</a>
+  <a class="btn btn--primary" href="contact.html">Request a demo</a>
+</div>
+
+
+<main id="main">
+  <section class="pagehead gridbg">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Home</a> / <a href="solutions.html">Solutions</a> / P6 schedule editor</p>
+      <p class="eyebrow">P6 schedule editor</p>
+      <h1 class="h-1">Build the schedule here. Hand the master scheduler a file P6 accepts.</h1>
+      <p class="lede" style="margin-top:var(--space-6);max-width:68ch">Most planners on a capital project do not live in Primavera P6, and most P6 licenses sit with one master scheduler. The VRSmartPlan Schedule Editor lets a planner build and status a CPM schedule in the browser, check it the way the master scheduler will, and export an XER that imports into P6 cleanly, or keep working outside P6 altogether.</p>
+      <div class="btn-row" style="margin-top:var(--space-8)"><a class="btn btn--primary" href="/VRSmartPlan/" target="_blank" rel="noopener">Open VRSmartPlan</a><a class="btn btn--ghost" href="contact.html">Book a walkthrough</a><a class="btn btn--ghost" href="vrsmartplan.html#download">Download for Windows and Mac</a></div>
+    </div>
+  </section>
+  <section class="section section--rule">
+    <div class="wrap">
+      <div class="toolgrid">
+        <div class="tool reveal"><h3>Start from what you have</h3><p>Open a P6 XER or XML, a Microsoft Project XML, or an Excel or CSV activity list with column matching for dates, durations, logic, WBS, calendars and progress.</p></div>
+        <div class="tool reveal"><h3>Logic and WBS</h3><p>Link activities finish-to-start, start-to-start, finish-to-finish or start-to-finish with lag or lead, by dragging bar to bar. Build the WBS tree with indent, outdent and drag and drop.</p></div>
+        <div class="tool reveal"><h3>Critical path as P6 calculates it</h3><p>Total float follows P6&rsquo;s own scheduling options and the project&rsquo;s Must Finish By date, with exact-hour calendars and level-of-effort behavior that matches P6.</p></div>
+        <div class="tool reveal"><h3>Ready for the master scheduler?</h3><p>Before export, a review lists what a master scheduler would send back: open ends, hard constraints, negative float, long durations, leads and lags, out-of-sequence progress. It warns and never blocks.</p></div>
+        <div class="tool reveal"><h3>P6-ready XER out</h3><p>The XER is written the way P6 writes it, with project calendars and the resources you assign, so the master scheduler imports it instead of rebuilding it. Microsoft Project XML is also available.</p></div>
+        <div class="tool reveal"><h3>Look-ahead and printing</h3><p>Look-ahead plans of 1 to 16 weeks shown on the bar chart, a Gantt PDF with current and baseline bars, and a print dialog for paper size, layout and a colorful team report.</p></div>
+        <div class="tool reveal"><h3>Analysis</h3><p>DCMA 14-point check, baselines, version comparison with half-step delay analysis, redundant logic, what-if scenarios, resource levelling and an S-curve.</p></div>
+        <div class="tool reveal"><h3>Risk and acceleration</h3><p>Monte Carlo schedule risk with correlation and activity drivers, plus an Acceleration tab that finds the cheapest critical work to shorten for a target finish.</p></div>
+        <div class="tool reveal"><h3>Progress by rules of credit</h3><p>Activity steps weighted by a shared library of rules of credit, exported to P6 as activity steps, with progress returned from VRPCS.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section section--panel">
+    <div class="wrap">
+      <div class="split split--top">
+        <div class="reveal">
+          <h2 class="h-2">Why planners use it alongside P6</h2>
+          <p class="body-muted" style="margin-top:var(--space-5)">A master scheduler on P6 and a team of planners in the editor work on the same schedule without anyone retyping it. Filters show which activity drives each filtered activity, and a relationships pane shows the logic around the selected one.</p>
+          <ul class="feat" style="margin-top:var(--space-6)">
+            <li><strong>Filters</strong> by status, WBS, discipline, contractor, resource, float, look-ahead and constraint</li>
+            <li><strong>Gantt chart</strong> in a clean presentation style, exported to Excel as a Gantt of the current view</li>
+            <li><strong>Reports</strong>: a one-click schedule summary and critical path report in PowerPoint or PDF</li>
+            <li><strong>Works offline</strong> in the browser or installed on Windows and Mac</li>
+          </ul>
+        </div>
+        <div></div>
+      </div>
+    </div>
+  </section>
+  <section class="section section--rule">
+    <div class="wrap wrap--default">
+      <h2 class="h-2 reveal">Questions</h2>
+      <div class="faq" style="margin-top:var(--space-6)">
+        <details><summary>Which P6 versions does the XER export work with?</summary><p>The export copies the tables and columns P6 itself writes, taken from a real P6 export. The planner picks a resource for hours and cost, and calendars go out as project calendars, which is what a master scheduler expects on import.</p></details>
+        <details><summary>Does the readiness review stop me exporting?</summary><p>No. It reports what needs attention and why, with each affected activity one click away, and then lets you export.</p></details>
+        <details><summary>Can I use it without ever touching P6?</summary><p>Yes. The editor schedules, statuses, levels and reports on its own. P6 is optional.</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="section section--tight">
+    <div class="wrap">
+      <p class="eyebrow">Related</p>
+      <div class="btn-row" style="margin-top:var(--space-4)"><a class="arrow-link" href="vrsmartplan.html" style="margin-right:var(--space-6)">VRSmartPlan <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a><a class="arrow-link" href="4d-scheduling.html" style="margin-right:var(--space-6)">4D scheduling <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a><a class="arrow-link" href="project-controls-dashboard.html" style="margin-right:var(--space-6)">Project controls dashboard <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+  <section class="section section--panel">
+    <div class="wrap" style="text-align:center">
+      <h2 class="h-2 reveal">See it on your own schedule.</h2>
+      <p class="lede reveal" style="margin:var(--space-5) auto 0;max-width:56ch">Open VRSmartPlan in the browser with a 14-day trial, or send us a P6 file and we will walk you through it on your own project.</p>
+      <div class="btn-row reveal" style="justify-content:center;margin-top:var(--space-8)"><a class="btn btn--primary" href="/VRSmartPlan/" target="_blank" rel="noopener">Open VRSmartPlan</a><a class="btn btn--ghost" href="contact.html">Request a demo</a></div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="VissRad home">
+          <img class="logo__mark" src="assets/brand/mark-red.svg" alt="" width="54" height="17">
+          <span class="logo__type">VissRad</span>
+        </a>
+        <p class="footer__tag">Wisdom in decision making</p>
+        <p class="small" style="margin-top:var(--space-5);max-width:34ch">Integrated project controls, completions and finance applications for industrial capital projects.</p>
+        <p class="small" style="margin-top:var(--space-5);max-width:34ch">Built by <a class="link" href="https://penningtongrp.com" rel="noopener">Pennington Group Associates</a> &mdash; data driven project management &amp; controls.</p>
+      </div>
+      <div>
+        <h3>Product</h3>
+        <ul role="list">
+          <li><a href="vrsmartplan.html">VRSmartPlan</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
+          <li><a href="platform.html">Platform</a></li>
+          <li><a href="modules.html">All modules</a></li>
+          <li><a href="platform.html#link">Link exchange</a></li>
+          <li><a href="platform.html#deployment">Deployment</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Evaluate</h3>
+        <ul role="list">
+          <li><a href="/app/" target="_blank" rel="noopener">Live demo</a></li>
+          <li><a href="contact.html">Request a demo</a></li>
+          <li><a href="modules.html#vissradai">VRAI</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul role="list">
+          <li><a href="company.html">About</a></li>
+          <li><a href="company.html#services">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://penningtongrp.com" rel="noopener">Pennington Group</a></li>
+          <li><a href="legal.html">Terms &amp; legal</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__base">
+      <p>&copy; 2026 Pennington Group LLC. All rights reserved. VissRad&trade; and the VissRad application names are trademarks of Pennington Group LLC. <a href="legal.html">Terms &amp; legal</a></p>
+      <p class="mono">Houston, Texas &middot; vissrad.com</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+<script>
+document.querySelectorAll('.vrp-ch').forEach(function(b){b.addEventListener('click',function(){var v=document.getElementById('vrp-video');v.currentTime=+b.dataset.t;v.play();v.scrollIntoView({behavior:'smooth',block:'center'});});});
+</script>
+</body>
+</html>

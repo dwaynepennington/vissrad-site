@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRSmartPlan &mdash; from the estimate to a working schedule and its controls</title>
-<meta name="description" content="VRSmartPlan, formerly VRProject: estimating, scheduling, eight planners, turnaround and maintenance, and VRPCS project controls and cost tracking. Open it in the browser or install it on Windows and Mac.">
+<title>VRSmartPlan: Estimating, P6-Ready Scheduling and Project Controls</title>
+<meta name="description" content="VRSmartPlan puts fifteen tools on one tool bar: estimating with PDF, CAD and IFC takeoff, a CPM schedule editor that writes P6-ready XER files, eight planners, turnarounds, 4D, earned value, risk and a weekly Project Dashboard. Browser or Windows and Mac, 14-day free trial.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="video.other">
-<meta property="og:title" content="VRSmartPlan &mdash; from the estimate to a working schedule and its controls">
-<meta property="og:description" content="VRSmartPlan, formerly VRProject: estimating, scheduling, eight planners, turnaround and maintenance, and VRPCS project controls and cost tracking. Open it in the browser or install it on Windows and Mac.">
+<meta property="og:title" content="VRSmartPlan &mdash; estimating, P6-ready scheduling and project controls in your browser">
+<meta property="og:description" content="VRSmartPlan puts fifteen tools on one tool bar: estimating with PDF, CAD and IFC takeoff, a CPM schedule editor that writes P6-ready XER files, eight planners, turnarounds, 4D, earned value, risk and a weekly Project Dashboard. Browser or Windows and Mac, 14-day free trial.">
 <meta property="og:url" content="https://vissrad.com/vrsmartplan.html">
 <meta property="og:image" content="https://vissrad.com/assets/img/vrproject-og.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,8 +20,8 @@
 <meta property="og:video:height" content="1080">
 <meta property="og:site_name" content="VissRad">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="VRSmartPlan &mdash; from the estimate to a working schedule and its controls">
-<meta name="twitter:description" content="VRSmartPlan, formerly VRProject: estimating, scheduling, eight planners, turnaround and maintenance, and VRPCS project controls and cost tracking. Open it in the browser or install it on Windows and Mac.">
+<meta name="twitter:title" content="VRSmartPlan &mdash; estimating, P6-ready scheduling and project controls in your browser">
+<meta name="twitter:description" content="VRSmartPlan puts fifteen tools on one tool bar: estimating with PDF, CAD and IFC takeoff, a CPM schedule editor that writes P6-ready XER files, eight planners, turnarounds, 4D, earned value, risk and a weekly Project Dashboard. Browser or Windows and Mac, 14-day free trial.">
 <meta name="twitter:image" content="https://vissrad.com/assets/img/vrproject-og.jpg">
 <link rel="canonical" href="https://vissrad.com/vrsmartplan.html">
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
@@ -31,7 +31,7 @@
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/style.css">
-<script>try{var t=localStorage.getItem('vissrad-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('vissrad-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <style>
 .vrp-chapters{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--space-2) var(--space-6);margin-top:var(--space-4);padding:0;list-style:none}
 .vrp-ch{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;padding:var(--space-2) var(--space-3);border-radius:var(--radius-sm,6px);color:var(--color-text-muted,inherit);font-size:0.95rem}
@@ -39,6 +39,9 @@
 .vrp-ch:focus-visible{outline:2px solid var(--color-primary,#e23a34);outline-offset:1px}
 .vrp-ch .mono{display:inline-block;min-width:3.2em;color:var(--color-primary,#e23a34)}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://vissrad.com/#org","name":"VissRad","legalName":"Pennington Group LLC","url":"https://vissrad.com/","logo":"https://vissrad.com/assets/img/og-card.png","slogan":"Wisdom in decision making","address":{"@type":"PostalAddress","addressLocality":"Houston","addressRegion":"TX","addressCountry":"US"},"parentOrganization":{"@type":"Organization","name":"Pennington Group Associates","url":"https://penningtongrp.com/"},"sameAs":["https://penningtongrp.com/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VRSmartPlan", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Construction estimating, scheduling and project controls", "operatingSystem": "Windows 10, Windows 11, macOS, Web browser", "url": "https://vissrad.com/vrsmartplan.html", "downloadUrl": "https://vissrad.com/vrsmartplan.html#download", "softwareVersion": "2026.12.17", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "14-day free trial"}, "featureList": ["Takeoff from PDF, DXF and IFC", "CPM schedule editor with P6 XER export", "Eight construction planners", "Turnaround estimating", "4D schedule on the IFC model", "Earned value and cost by cost code", "Risk register", "Project Dashboard with Excel, PDF, PowerPoint, Power BI and SharePoint output", "Procurement delivery tracking against P6 need dates", "Cost Book of 134,594 public rates"], "publisher": {"@id": "https://vissrad.com/#org"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need Primavera P6 to use VRSmartPlan?", "acceptedAnswer": {"@type": "Answer", "text": "No. VRSmartPlan has its own CPM schedule editor and calculates the critical path and total float the way P6 does. When the project runs on P6, it reads XER and XML files and writes an XER that a master scheduler can import into P6."}}, {"@type": "Question", "name": "Can it run on a locked-down company computer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It runs in Microsoft Edge or Google Chrome straight from vissrad.com, or installs on Windows or Mac without administrator rights, a server or an internet connection. Project data stays in the browser or on the computer and is not uploaded."}}, {"@type": "Question", "name": "Where do the cost rates come from?", "acceptedAnswer": {"@type": "Answer", "text": "From public sources: Davis-Bacon and BLS wages, NTRP unit man-hours, USACE, FEMA and Caltrans equipment rates, DOT bid prices, FTA, DoD and EIA unit costs, national laboratory power and energy costs, NETL process equipment costs, GSA per diem and fuel prices, area cost factors and escalation indices. You can add your own libraries on top."}}, {"@type": "Question", "name": "How does a team share one project?", "acceptedAnswer": {"@type": "Answer", "text": "Each project can have its own link on vissrad.com, and the project can be published to the team through SharePoint. A project snapshot opens on another person's computer as a what-if copy, so they can try scenarios without changing the master."}}, {"@type": "Question", "name": "Which reports can it produce?", "acceptedAnswer": {"@type": "Answer", "text": "The Project Dashboard and VRPT produce PDF reports, Excel workbooks with the board and its charts, editable PowerPoint, a Power BI project with the data, and a read-only SharePoint or Teams page. The schedule editor prints Gantt charts and a schedule summary and critical path report."}}, {"@type": "Question", "name": "Is there a free trial?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every installation starts with a 14-day trial of all fifteen tools. After that, a license key unlocks it. Ask us about licensing."}}]}</script>
 </head>
 <body>
 
@@ -52,6 +55,8 @@
     </a>
       <p class="header__tag">&ldquo;Wisdom In Decision Making&rdquo;</p>
     <nav class="nav" aria-label="Main">
+      <a href="vrsmartplan.html" aria-current="page">VRSmartPlan</a>
+      <a href="solutions.html">Solutions</a>
       <a href="platform.html">Platform</a>
       <a href="modules.html">Modules</a>
       <a href="demo.html">Demo</a>
@@ -67,6 +72,8 @@
   </div>
 </header>
 <div class="drawer" data-drawer data-open="false">
+  <a href="vrsmartplan.html">VRSmartPlan</a>
+  <a href="solutions.html">Solutions</a>
   <a href="platform.html">Platform</a>
   <a href="modules.html">Modules</a>
   <a href="demo.html">Demo</a>
@@ -79,8 +86,8 @@
   <section class="pagehead gridbg">
     <div class="wrap">
       <p class="eyebrow">VRSmartPlan</p>
-      <h1 class="h-1">From the estimate to a working schedule and its controls.</h1>
-      <p class="lede" style="margin-top:var(--space-6)">VRSmartPlan, formerly VRProject, brings fifteen tools together on one tool bar: VREstimator, the VRScheduler Schedule Editor and schedule analysis, VR4D, which plays your P6 schedule on the IFC model, VRPlanner and seven specialist planners, VRTAR turnarounds, VRCMMS maintenance, VRPCS project controls and cost tracking, and VRRisk, included in every license: a risk register with threats, opportunities and issues on a 5x5 matrix, tied to your WBS cost codes and P6 activities, in the same register file as the VissRad Suite VRRisk. The Schedule Editor sends its schedule to VRPCS to set the baseline, then each statused update to report earned, actual and budget hours, SPI and CPI; VRPCS sends the progress entered there back to the Schedule Editor, its analysis tabs and the Project Dashboard. Its Cost Book holds 134,594 public rates in 55 data sets for VREstimator and the planners: Davis-Bacon and BLS wages, NTRP unit man-hours, USACE, FEMA and Caltrans equipment rates, DOT bid prices, FTA, DoD and EIA unit costs, NREL, INL, LBNL and PNNL power and energy costs, BOEM offshore decommissioning costs, NETL process equipment costs, production rates, GSA per diem and fuel prices, area cost factors and escalation indices. The schedule analysis includes an Acceleration tab that finds the cheapest critical work to shorten for a target finish date. It runs the same online in the browser or installed on a Windows or Mac computer.</p>
+      <h1 class="h-1">From the estimate to a P6-ready schedule and its controls.</h1>
+      <p class="lede" style="margin-top:var(--space-6)">Fifteen tools on one tool bar, from the takeoff to the P6 schedule, the weekly report and the earned value behind it. Built so a planner with little or no P6 experience can produce a schedule the master scheduler loads straight into Primavera P6, or use outside P6 altogether. It runs the same in the browser or installed on Windows and Mac, with no server and no administrator rights. VRSmartPlan was formerly VRProject.</p>
       <div class="btn-row" style="margin-top:var(--space-8)">
         <a class="btn btn--primary" href="/VRSmartPlan/" target="_blank" rel="noopener">Open VRSmartPlan</a>
         <a class="btn btn--ghost" href="#download">Download for Windows and Mac</a>
@@ -107,7 +114,7 @@
         <h2 class="h-3">Jump to a section</h2>
         <ul role="list" class="vrp-chapters">
           <li><button type="button" class="vrp-ch" data-t="0"><span class="mono">0:00</span> Opening</button></li>
-          <li><button type="button" class="vrp-ch" data-t="10"><span class="mono">0:10</span> Thirteen tools, one tool bar</button></li>
+          <li><button type="button" class="vrp-ch" data-t="10"><span class="mono">0:10</span> Tools on one tool bar</button></li>
           <li><button type="button" class="vrp-ch" data-t="45"><span class="mono">0:45</span> VREstimator: takeoff to proposal</button></li>
           <li><button type="button" class="vrp-ch" data-t="108"><span class="mono">1:48</span> VRScheduler: editor and analysis</button></li>
           <li><button type="button" class="vrp-ch" data-t="158"><span class="mono">2:38</span> VRPlanner: step-out, work steps and loading</button></li>
@@ -116,6 +123,53 @@
           <li><button type="button" class="vrp-ch" data-t="324"><span class="mono">5:24</span> VRTAR and VRCMMS</button></li>
           <li><button type="button" class="vrp-ch" data-t="346"><span class="mono">5:46</span> Your data, online or installed</button></li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section section--rule" id="tools">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Fifteen tools</p>
+        <h2 class="h-1">One tool bar, one project, every hand-off already wired.</h2>
+        <p class="lede">The estimate feeds the planners, the planners feed the schedule, the schedule sets the VRPCS baseline, and VRPCS sends progress back. Every tool follows the project you have open.</p>
+      </div>
+      <div class="toolgrid" style="margin-top:var(--space-10)">
+        <a class="tool reveal" href="estimating-software.html"><h3>VREstimator</h3><p>Takeoff from PDF drawings, DXF CAD files and IFC models, with the drawing scale read from the title block, symbol auto-count and drawing scans for bills of material. Priced from the Cost Book.</p></a>
+        <a class="tool reveal" href="p6-schedule-editor.html"><h3>VRScheduler</h3><p>A CPM schedule editor and P6 schedule analysis: critical path calculated the way P6 does, float, DCMA checks, baselines, look-ahead, version comparison, Monte Carlo risk and acceleration.</p></a>
+        <a class="tool reveal" href="4d-scheduling.html"><h3>VR4D</h3><p>Plays your P6 or Microsoft Project schedule on the IFC model: planned, actual and forecast, with elements linked to activities by rules.</p></a>
+        <a class="tool reveal" href="turnaround-planning-software.html"><h3>VRPlanner</h3><p>Steps out capital work into work steps, crews, craft hours, equipment and materials, then loads the plan into the schedule.</p></a>
+        <a class="tool reveal" href="turnaround-planning-software.html"><h3>VRDCPlanner</h3><p>Data center construction planning: power, cooling, hall fit-out, rack integration and commissioning.</p></a>
+        <a class="tool reveal" href="turnaround-planning-software.html"><h3>VRE&amp;IPlanner</h3><p>Electrical and instrumentation planning with its own module library and rules of credit.</p></a>
+        <a class="tool reveal" href="turnaround-planning-software.html"><h3>VRPowerPlanner</h3><p>Power plant construction planning, tied into turnover and close-out.</p></a>
+        <a class="tool reveal" href="turnaround-planning-software.html"><h3>VRPowerOutage</h3><p>Power plant outage planning, from scope to fragnet.</p></a>
+        <a class="tool reveal" href="turnaround-planning-software.html"><h3>VRUpstreamPlanner</h3><p>Upstream oil and gas field development planning.</p></a>
+        <a class="tool reveal" href="turnaround-planning-software.html"><h3>VRMidstreamPlanner</h3><p>Pipeline and station construction planning.</p></a>
+        <a class="tool reveal" href="turnaround-planning-software.html"><h3>VRRailHighwayPlanner</h3><p>Rail and heavy highway construction planning.</p></a>
+        <a class="tool reveal" href="turnaround-planning-software.html"><h3>VRTAR</h3><p>Module-driven turnaround estimating: 330 modules return tasks, crew hours, equipment, logic and material, out to Excel, P6 or SAP.</p></a>
+        <a class="tool reveal" href="modules.html#vissradcmms"><h3>VRCMMS</h3><p>Maintenance management, with hand-offs to the schedule and to turnaround planning.</p></a>
+        <a class="tool reveal" href="project-controls-dashboard.html"><h3>VRPCS</h3><p>Project controls and cost tracking: earned value from rules of credit, cost by cost code, SPI and CPI, with progress sent back to the schedule.</p></a>
+        <a class="tool reveal" href="modules.html#vissradrisk"><h3>VRRisk</h3><p>A risk register of threats, opportunities and issues on a 5x5 matrix, tied to WBS cost codes and P6 activities. In every license.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--panel" id="new">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Added this quarter</p>
+        <h2 class="h-1">What VRSmartPlan does now that it did not in October.</h2>
+      </div>
+      <div class="toolgrid" style="margin-top:var(--space-10)">
+        <a class="tool tool--new reveal" href="project-controls-dashboard.html"><h3>Project Dashboard</h3><p>A one-page schedule and performance board for the weekly meeting. It reads contractors&rsquo; weekly PDF reports, even in different layouts, and checks the figures before they reach the board. Out to Excel, PDF, PowerPoint, Power BI or a SharePoint page.</p></a>
+        <a class="tool tool--new reveal" href="procurement-delivery-tracker.html"><h3>VRPT Procurement</h3><p>Weekly ETA, ROS and P6 need dates for every delivery line, compared with your logistics provider&rsquo;s tracker, with the deliveries that hold up critical work flagged.</p></a>
+        <a class="tool tool--new reveal" href="p6-schedule-editor.html"><h3>P6-ready export</h3><p>The schedule goes out as an XER written the way P6 writes it, with project calendars and resources, after a &ldquo;Ready for the master scheduler?&rdquo; review that warns but never blocks.</p></a>
+        <a class="tool tool--new reveal" href="estimating-software.html"><h3>Model takeoff</h3><p>Quantities read from IFC models by class and size, priced by count, length, area, volume or steel weight, and tracked across revisions.</p></a>
+        <a class="tool tool--new reveal" href="estimating-software.html"><h3>Cost Book</h3><p>134,594 public rates in 55 data sets: Davis-Bacon and BLS wages, NTRP unit man-hours, USACE, FEMA and Caltrans equipment rates, DOT bid prices, NETL process equipment costs, GSA per diem, area cost factors and escalation indices.</p></a>
+        <a class="tool tool--new reveal" href="#faq"><h3>Team updates</h3><p>Publish the project to the team through SharePoint, give each project its own link, share a project snapshot that opens as a what-if copy, and send library updates as a single data pack.</p></a>
+        <a class="tool tool--new reveal" href="p6-schedule-editor.html"><h3>Gantt and Excel Gantt</h3><p>A clean, presentation-ready bar chart in the schedule editor, with the current view exported to Excel as a Gantt chart.</p></a>
+        <a class="tool tool--new reveal" href="p6-schedule-editor.html"><h3>Acceleration</h3><p>Finds the cheapest critical work to shorten for a target finish date, with a time-cost curve and an XER of the shortened schedule.</p></a>
       </div>
     </div>
   </section>
@@ -190,6 +244,24 @@
     </div>
   </section>
 
+  <section class="section section--rule" id="faq">
+    <div class="wrap wrap--default">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Questions</p>
+        <h2 class="h-1">Straight answers before you install.</h2>
+      </div>
+      <div class="faq" style="margin-top:var(--space-8)">
+        <details><summary>Do I need Primavera P6 to use VRSmartPlan?</summary><p>No. VRSmartPlan has its own CPM schedule editor and calculates the critical path and total float the way P6 does. When the project runs on P6, it reads XER and XML files and writes an XER that a master scheduler can import into P6.</p></details>
+        <details><summary>Can it run on a locked-down company computer?</summary><p>Yes. It runs in Microsoft Edge or Google Chrome straight from vissrad.com, or installs on Windows or Mac without administrator rights, a server or an internet connection. Project data stays in the browser or on the computer and is not uploaded.</p></details>
+        <details><summary>Where do the cost rates come from?</summary><p>From public sources: Davis-Bacon and BLS wages, NTRP unit man-hours, USACE, FEMA and Caltrans equipment rates, DOT bid prices, FTA, DoD and EIA unit costs, national laboratory power and energy costs, NETL process equipment costs, GSA per diem and fuel prices, area cost factors and escalation indices. You can add your own libraries on top.</p></details>
+        <details><summary>How does a team share one project?</summary><p>Each project can have its own link on vissrad.com, and the project can be published to the team through SharePoint. A project snapshot opens on another person&rsquo;s computer as a what-if copy, so they can try scenarios without changing the master.</p></details>
+        <details><summary>Which reports can it produce?</summary><p>The Project Dashboard and VRPT produce PDF reports, Excel workbooks with the board and its charts, editable PowerPoint, a Power BI project with the data, and a read-only SharePoint or Teams page. The schedule editor prints Gantt charts and a schedule summary and critical path report.</p></details>
+        <details><summary>Is there a free trial?</summary><p>Yes. Every installation starts with a 14-day trial of all fifteen tools. After that, a license key unlocks it. <a class="link" href="contact.html">Ask us about licensing</a>.</p></details>
+      </div>
+    </div>
+  </section>
+
+
 </main>
 
 <footer class="footer">
@@ -207,6 +279,8 @@
       <div>
         <h3>Product</h3>
         <ul role="list">
+          <li><a href="vrsmartplan.html">VRSmartPlan</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
           <li><a href="platform.html">Platform</a></li>
           <li><a href="modules.html">All modules</a></li>
           <li><a href="platform.html#link">Link exchange</a></li>
