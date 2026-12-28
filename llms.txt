@@ -1,8 +1,12 @@
 # VissRad
 
-> VissRad is a suite of project delivery software for industrial capital projects and turnarounds, built by Pennington Group Associates (Houston, Texas). VRSmartPlan brings fifteen of its tools together in the browser or installed on Windows and Mac: estimating and takeoff, a CPM schedule editor with P6-ready XER export, eight construction planners, turnaround planning, 4D, project controls with earned value, risk, procurement delivery tracking and a weekly Project Dashboard.
+> VissRad provides fractional project managers, project controls managers, schedulers, cost engineers, estimators and reporting analysts to industrial capital projects and turnarounds, plus interim cover, dedicated placements and defined deliverables. It is based in Houston, Texas, and is part of Pennington Group Associates. Its own software suite supports that work and is also sold separately.
 
-## Products
+## Services
+- [Fractional project management and project controls](https://vissrad.com/): roles, value, break-even calculator and ways to engage
+
+## Software
+- [Software overview](https://vissrad.com/software.html)
 - [VRSmartPlan](https://vissrad.com/vrsmartplan.html): fifteen tools on one tool bar, 14-day free trial
 - [All 25 modules](https://vissrad.com/modules.html): the full VissRad suite in five packs
 - [Platform](https://vissrad.com/platform.html): how the modules exchange documents, deployment options
@@ -14,9 +18,6 @@
 - [Turnaround and construction planning](https://vissrad.com/turnaround-planning-software.html)
 - [Project controls dashboard](https://vissrad.com/project-controls-dashboard.html)
 - [Procurement delivery tracking](https://vissrad.com/procurement-delivery-tracker.html)
-
-## Services
-- [VissRad Advisory Group](https://vissrad.com/advisory.html): fractional project management and project controls, interim cover and staff augmentation
 
 ## Company
 - [About VissRad](https://vissrad.com/company.html)
