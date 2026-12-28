@@ -15,6 +15,9 @@
 - [Project controls dashboard](https://vissrad.com/project-controls-dashboard.html)
 - [Procurement delivery tracking](https://vissrad.com/procurement-delivery-tracker.html)
 
+## Services
+- [VissRad Advisory Group](https://vissrad.com/advisory.html): fractional project management and project controls, interim cover and staff augmentation
+
 ## Company
 - [About VissRad](https://vissrad.com/company.html)
 - [Contact and demos](https://vissrad.com/contact.html)
