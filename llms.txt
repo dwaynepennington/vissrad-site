@@ -1,6 +1,6 @@
 # VissRad
 
-> VissRad provides fractional project managers, project controls managers, schedulers, cost engineers, estimators and reporting analysts to industrial capital projects and turnarounds, plus interim cover, dedicated placements and defined deliverables. It is based in Houston, Texas, and is part of Pennington Group Associates. Its own software suite supports that work and is also sold separately.
+> VissRad provides fractional project managers, project controls managers, schedulers, cost engineers, estimators and reporting analysts to industrial capital projects, turnarounds and maintenance, plus interim cover, dedicated placements and defined deliverables. It is based in Houston, Texas, and is part of Pennington Group Associates. Its own software suite supports that work and is also sold separately.
 
 ## Services
 - [Fractional project management and project controls](https://vissrad.com/): roles, value, break-even calculator and ways to engage
