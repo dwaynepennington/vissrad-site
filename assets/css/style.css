@@ -293,7 +293,7 @@ a.card:hover { border-color: var(--color-border-strong); transform: translateY(-
   margin-left: calc(var(--space-2) * -1);
   padding-top: 0.15em;
 }
-@media (max-width: 1140px) { .header__tag { display: none; } }
+@media (max-width: 1360px) { .header__tag { display: none; } }
 
 .nav { display: flex; align-items: center; gap: var(--space-1); margin-left: auto; }
 .nav a {
@@ -770,3 +770,66 @@ a.tool { display: block; color: inherit; text-decoration: none; }
 .faq details p { margin-top: var(--space-3); color: var(--color-text-muted); max-width: 72ch; }
 .crumbs { font-family: var(--font-mono); font-size: var(--text-xs); letter-spacing: .06em; color: var(--color-text-faint); margin-bottom: var(--space-5); }
 .crumbs a { color: var(--color-text-muted); }
+
+/* ==========================================================================
+   VissRad Advisory Group: fractional and staff augmentation pages
+   ========================================================================== */
+.va-lock { display: inline-flex; flex-direction: column; gap: 2px; padding-left: var(--space-4); border-left: 3px solid var(--color-primary); }
+.va-lock b { font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; line-height: 1.15; }
+.va-lock span { font-family: var(--font-mono); font-size: var(--text-xs); letter-spacing: .06em; opacity: .75; }
+.va-fig { border: 1px solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); padding: var(--space-6); }
+.va-fig svg { display: block; width: 100%; height: auto; }
+.va-fig text { font-family: var(--font-mono); font-size: 12px; fill: var(--color-text-muted); }
+.va-need { fill: none; stroke: var(--color-primary); stroke-width: 3; stroke-linecap: round; }
+.js .va-need { stroke-dasharray: 1200; stroke-dashoffset: 1200; }
+.js .is-in .va-need, .js .va-fig.is-in .va-need { animation: va-draw 2.2s .2s cubic-bezier(.16,1,.3,1) forwards; }
+@keyframes va-draw { to { stroke-dashoffset: 0; } }
+.va-idle { fill: var(--color-text-faint); opacity: .18; }
+.va-use { fill: var(--color-primary); opacity: .2; }
+.va-full { stroke: var(--color-text-faint); stroke-width: 2; stroke-dasharray: 6 6; }
+.va-tablewrap { overflow-x: auto; border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+.va-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: var(--text-sm); }
+.va-table th, .va-table td { padding: var(--space-4) var(--space-5); text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-divider); }
+.va-table tr:last-child > * { border-bottom: 0; }
+.va-table thead th { font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 500; letter-spacing: .05em; text-transform: uppercase; color: var(--color-text-muted); background: var(--color-surface); }
+.va-table tbody th { font-weight: 700; color: var(--color-text); width: 24%; }
+.va-table td { color: var(--color-text-muted); }
+.va-table td:last-child { color: var(--color-text); }
+.va-calc { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: var(--space-8); }
+.va-calc label { display: flex; justify-content: space-between; gap: var(--space-4); font-size: var(--text-sm); font-weight: 700; color: var(--color-text); }
+.va-calc label output { font-family: var(--font-mono); font-weight: 500; }
+.va-calc input[type=range] { width: 100%; margin: var(--space-3) 0 var(--space-6); accent-color: var(--color-primary); min-height: 28px; }
+.va-out { display: grid; gap: var(--space-4); align-content: start; }
+.va-out div { padding-bottom: var(--space-4); border-bottom: 1px solid var(--color-divider); }
+.va-out div:last-child { border: 0; }
+.va-out b { display: block; font-family: var(--font-display); font-size: var(--text-xl); line-height: 1.1; color: var(--color-text); font-variant-numeric: tabular-nums; }
+.va-out .va-key b { color: var(--color-accent-text); font-size: var(--text-2xl); }
+.va-out span { font-size: var(--text-sm); color: var(--color-text-muted); }
+.va-month { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: var(--space-4); }
+@media (max-width: 860px) { .va-month { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 520px) { .va-month { grid-template-columns: minmax(0,1fr); } }
+.va-month > div { border-top: 3px solid var(--color-primary); padding-top: var(--space-4); }
+.va-list { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-4); }
+.va-list li { padding-left: var(--space-6); position: relative; color: var(--color-text-muted); }
+.va-list li::before { content: ''; position: absolute; left: 0; top: .6em; width: 10px; height: 2px; background: var(--color-primary); }
+.va-list strong { color: var(--color-text); }
+.va-faq details { border-top: 1px solid var(--color-border); padding: var(--space-5) 0; }
+.va-faq details:last-child { border-bottom: 1px solid var(--color-border); }
+.va-faq summary { cursor: pointer; font-weight: 700; font-size: var(--text-base); color: var(--color-text); }
+.va-faq p { margin-top: var(--space-3); color: var(--color-text-muted); max-width: 72ch; }
+.va-src { font-size: var(--text-xs); color: var(--color-text-faint); max-width: 90ch; }
+.va-src a { color: inherit; }
+@media (prefers-reduced-motion: reduce) { .js .va-need { stroke-dashoffset: 0; animation: none !important; } }
+.va-lock { margin-bottom: var(--space-2); }
+.va-cards3 { grid-template-columns: repeat(3, minmax(0,1fr)); }
+@media (max-width: 900px) { .va-cards3 { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 620px) {
+  .va-cards3 { grid-template-columns: minmax(0,1fr); }
+  .va-table { min-width: 0; }
+  .va-table thead { display: none; }
+  .va-table, .va-table tbody, .va-table tr, .va-table th, .va-table td { display: block; width: auto !important; }
+  .va-table tr { padding: var(--space-4) var(--space-5); border-bottom: 1px solid var(--color-border); }
+  .va-table tr:last-child { border-bottom: 0; }
+  .va-table th, .va-table td { padding: var(--space-1) 0; border: 0 !important; }
+  .va-table td::before { content: attr(data-l); display: block; margin-top: var(--space-2); font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-text-faint); }
+}
